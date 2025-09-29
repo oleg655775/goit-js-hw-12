@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API_URL = 'https://pixabay.com/api/';
-const API_KEY = '52314850-74672a1c95493b5a9d1e8462c';
+const API_KEY = '52501564-22996aafeacde5ce6ab181761';
 const limit = 15;
 
 export default async function getImagesByQuery(query, page) {
@@ -18,5 +18,5 @@ export default async function getImagesByQuery(query, page) {
   const result = await axios.get(`${API_URL}?${searchParams}`);
   const totalPages = Math.ceil(result.data.totalHits / limit);
 
-  return {data: result.data.hits, totalPages};
+  return { data: result.data.hits, totalPages };
 }
